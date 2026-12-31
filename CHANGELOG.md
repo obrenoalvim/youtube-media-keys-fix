@@ -6,6 +6,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Fixed
+- Play and pause keys now control a Short opened after a regular video.
+
 ## [0.1.0] - 2026-11-12
 
 ### Added
