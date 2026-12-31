@@ -5,7 +5,9 @@
   const pageHandlers = {};
 
   const mainVideo = () =>
-    document.querySelector("#movie_player video.html5-main-video") ?? document.querySelector("#movie_player video");
+    location.pathname.startsWith("/shorts/")
+      ? document.querySelector("#shorts-player video")
+      : document.querySelector("#movie_player video.html5-main-video") ?? document.querySelector("#movie_player video");
 
   const act = (action) => (details) => {
     const video = mainVideo();

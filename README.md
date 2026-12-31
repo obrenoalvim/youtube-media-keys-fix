@@ -45,7 +45,7 @@ The extension runs a small script inside `youtube.com`, before the page code.
 
 - It wraps `MediaSession.setActionHandler`. When YouTube registers its own `play` and `pause` handlers, the extension swaps in handlers that act on the main player (`#movie_player`), so a hover preview or a queued video cannot take the keys.
 - It sets `playbackState` from what the main player is really doing, and refreshes it on `play`, `pause`, `playing`, `emptied`, `ended` and on every YouTube page change. No timers, no polling.
-- On pages with no main player, such as Shorts, it hands the key back to the handler YouTube registered.
+- On a Short (`/shorts/`), it acts on the Short's own player (`#shorts-player`) and ignores the main player, which can stay hidden in the page after a regular video. If there is no Short player, it hands the key back to the handler YouTube registered.
 
 It needs no permission. The only thing in the manifest is a content script for `https://www.youtube.com/*`.
 

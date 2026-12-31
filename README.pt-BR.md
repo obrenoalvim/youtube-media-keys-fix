@@ -45,7 +45,7 @@ A extensão roda um script pequeno dentro do `youtube.com`, antes do código da 
 
 - Ela envolve o `MediaSession.setActionHandler`. Quando o YouTube registra os próprios handlers de `play` e `pause`, a extensão troca por handlers que agem no player principal (`#movie_player`), então uma prévia ao passar o mouse ou um vídeo da fila não conseguem pegar as teclas.
 - Ela define o `playbackState` a partir do que o player principal está realmente fazendo, e atualiza em `play`, `pause`, `playing`, `emptied`, `ended` e a cada troca de página do YouTube. Sem timers, sem polling.
-- Em páginas sem player principal, como o Shorts, ela devolve a tecla para o handler que o YouTube registrou.
+- Em um Short (`/shorts/`), ela age no player do próprio Short (`#shorts-player`) e ignora o player principal, que pode continuar escondido na página depois de um vídeo comum. Se não houver player de Short, ela devolve a tecla para o handler que o YouTube registrou.
 
 Não pede nenhuma permissão. A única coisa no manifest é um content script para `https://www.youtube.com/*`.
 
