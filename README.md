@@ -16,6 +16,8 @@ Fixes the keys that go dead after you queue a video or use the miniplayer. A Chr
 
 [The problem](#the-problem) · [Install](#install) · [How it works](#how-it-works) · [Limits](#limits) · [Tests](#tests) · [FAQ](#faq)
 
+<img src=".github/social-preview.png" alt="youtube-media-keys-fix: Play and pause keys that stay on your video." width="860">
+
 </div>
 
 ---

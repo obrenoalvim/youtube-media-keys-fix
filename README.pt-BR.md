@@ -16,6 +16,8 @@ Conserta as teclas que morrem depois de você pôr um vídeo na fila ou usar o m
 
 [O problema](#o-problema) · [Instalar](#instalar) · [Como funciona](#como-funciona) · [Limites](#limites) · [Testes](#testes) · [Perguntas frequentes](#perguntas-frequentes)
 
+<img src=".github/social-preview.png" alt="youtube-media-keys-fix: Play and pause keys that stay on your video." width="860">
+
 </div>
 
 ---
